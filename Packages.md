@@ -8,7 +8,7 @@ typedef struct tagDc2GenericEntry
 	u32 reserve[6];	// round entry to 32 bytes
 } DC2_ENTRY_GENERIC;
 ```
-Each of these entries is exactly 32 bytes for Dino Crisis 2, while it was 16 bytes for the first Dino Crisis. In most cases the entry data can by type-cast to several types which match and never exceed 16 bytes (the reason to expand to 32 bytes is unknown, probably a planned feature for complexity).
+Each of these entries is exactly 32 bytes for Dino Crisis 2, while it was 16 bytes for the first Dino Crisis. In most cases the entry data can by type-cast to several types which match and never exceed 16 bytes (the reason to expand to 32 bytes is unknown, probably a planned feature for complexity). In order to obtain the count of these entries, the game checks for type == 'dumm' - whenever that string is found or we reach the max amount that can store in 2048 bytes (64 entries), extraction is halted.
 
 These are the types available to the game, depending on the architecture on which it runs:
 ```cpp
