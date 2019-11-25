@@ -22,7 +22,7 @@ void UnswizzleGfx(DC2_ENTRY_GFX* gfx_p, u8* buf_p)
 			for (int j = 0; j < 32; j++)
 			{
 				memcpy(scanline, bcopy, 64);
-				bcopy += 64;			// next swizzled chunk
+				bcopy += 64;		// next swizzled chunk
 				scanline += bw;		// next pixel scanline
 			}
 		}
