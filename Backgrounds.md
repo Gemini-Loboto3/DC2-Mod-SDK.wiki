@@ -3,8 +3,8 @@ DBS files inside the DATA folder are used to store backgrounds and masking graph
 |-Package
 |--Masking data
 |--JPEG background
-|--Mask palette
-|--Mask graphics arranged as 18x18 blocks OR Big mask graphics
+|--Mask palette (optional)
+|--Mask graphics (optional)
 |-Package
 |-[...]
 |-Package```
