@@ -9,3 +9,15 @@ DBS files inside the DATA folder are used to store backgrounds and masking graph
 |-[...]
 |-Package
 ```
+##Masking data
+The masking data is stored with 4 leading bytes counting how many mask entries there are in the structure, and the following structure to dictate how masks are assembled on screen:
+```cpp
+typedef struct
+{
+    uint8_t x;           // screen position: x / 16
+    uint8_t y: 4;        // screen position: y / 16
+    uint8_t dummy : 4;   // unused
+    uint16_t depth;      // z-depth value
+};
+```
+Each entry represents a 16x16 square in the masking graphics, with no uv maps required.
