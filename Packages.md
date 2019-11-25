@@ -68,3 +68,5 @@ typedef struct tagDc2EntryMp3
 	u32 loop;		// 1 = loop, 0 = non looping
 } DC2_ENTRY_MP3;
 ```
+
+In order to seek correctly between the various sub-files inside a package, the game rounds the size value of each chunk to 2048 bytes (the size of a data sector on PlayStation, which was also kept on PC).
