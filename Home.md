@@ -7,9 +7,9 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 * [Description file](Description-file)
 
 ## Built in mod support
-* [XML files](https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/XML-files)
-* [Video files](https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/Video-files)
-* [Png support](https://github.com/Gemini-Loboto3/RE2-Mod-SDK/wiki/Png-Support)
+* [XML files](XML-files)
+* [Video files](Video-files)
+* [Png support](Png-Support)
 
 ## Useful stuff
 * [Debug mode](Debug-mode)
@@ -19,3 +19,6 @@ Mod-sdk is the extensive mod support implemented into Classic REbirth. It provid
 
 ## Formats
 * [DBS](Backgrounds)
+* [Packages](Packages)
+* [Swizzle graphics](Swizzle-graphics)
+* [Lzss decompression](Lzss-decompression)
