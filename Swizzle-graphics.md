@@ -10,7 +10,7 @@ void UnswizzleGfx(DC2_ENTRY_GFX* gfx_p, u8* buf_p)
 
 	u8* bcopy = buffer;
 	int tw = gfx_p->w / 32;	// horizontal counter
-	int bw = tw * 64;		// tim scanline size
+	int bw = tw * 64;	// texture scanline size
 	// rearrange swizzled texture
 	for (int yi = 0; yi < gfx_p->h; yi += 32)
 	{
