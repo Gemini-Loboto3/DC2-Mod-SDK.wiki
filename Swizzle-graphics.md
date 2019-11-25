@@ -1,6 +1,6 @@
-Most of the original game's textures are swizzled or, in other terms, arranged in blocks of 2048 bytes per slice. This is a trick used by the engine to move data to video ram in little chunks without having to hold the whole picture in ram before DMA takes place. On PC the game behaves differently and unswizzles it so that an whole texture can be reassembled from all the chunks.
+Most of the original game's textures are swizzled or, in other terms, arranged in blocks of 2048 bytes per slice. This is a trick used by the engine to move data to video ram in little chunks without having to hold the whole picture in ram before DMA takes place. On PC the game behaves differently and unswizzles data so that a whole texture can be reassembled from all the chunks.
 
-This is the C++ unswizzling algorithm used to recreate graphics in an actual representable format:
+This is the C++ unswizzling algorithm used to reassemble graphics in the correct order:
 ```cpp
 void UnswizzleGfx(DC2_ENTRY_GFX* gfx_p, u8* buf_p)
 {
