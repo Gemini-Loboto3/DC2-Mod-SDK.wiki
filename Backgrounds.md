@@ -7,4 +7,5 @@ DBS files inside the DATA folder are used to store backgrounds and masking graph
 |--Mask graphics (optional)
 |-Package
 |-[...]
-|-Package```
+|-Package
+```
