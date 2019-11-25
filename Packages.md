@@ -42,13 +42,13 @@ enum GEntryTypePC
 ```
 So depending on what enumeration Id a sub-file has, we can have a multitude of type that we can cast to, in order to obtain more information on how to handle chunks correctly.
 ```cpp
-// compressed data
-typedef struct tagDc2EntryGfx
+// literal or compressed data
+typedef struct tagDc2EntryLzs
 {
 	u32 type;
 	u32 size;
-	u32 dec_size;	// decompressed size
-} DC2_ENTRY_GFX;
+	u32 ptr;		// destination in ram
+} DC2_ENTRY_LZS;
 
 // for TEXTURE (compressed or not) and PALETTE types
 typedef struct tagDc2EntryGfx
