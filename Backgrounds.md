@@ -40,7 +40,7 @@ This data is only used when a background uses a full screen mask (indicated by a
 
 ## Mask graphics
 ### Regular mask (type 0)
-These are the graphics used to mask parts of the background so that entities can seamlessly pass through a pseudo 3D environment. They are lzss compressed (despite type 0 marking no compression usage) with no swizzling, and are stored as 18x18 blocks of images in 16 bits per pixel. These 18x18 tiles generally have the same color format as cluts, but use the MSB (0x8000) to indicate if a pixel is fully transparent or not.
+These are the graphics used to mask parts of the background so that entities can seamlessly pass through a pseudo 3D environment. They are lzss compressed (despite type 0 marking no compression usage) with no swizzling, and are stored as 18x18 blocks of images in 16 bits per pixel. These 18x18 tiles generally have the same color format as cluts, but use the MSB (0x8000) to indicate if a pixel is fully transparent or not.</br>
 **Note:** On PlayStation these are assembled as 16x16 blocks of graphics and are stored as swizzle-compressed textures. On PC format and size have been changed so that masks can be filtered with no visible seams, yet are still treated in terms of screen placement as 16x16 blocks.
 
 ### Large mask (type 8)
